@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-29 15:06+0000\n"
+"POT-Creation-Date: 2026-12-14 12:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,11 +21,11 @@ msgid "Additional Resources"
 msgstr ""
 
 #: ../content/additional-resources.rst:4
-msgid "otobo.de"
+msgid "otobo.io"
 msgstr ""
 
 #: ../content/additional-resources.rst:5
-msgid "The OTOBO website with source code, documentation and news is available at `www.otobo.de <https://www.otobo.de/>`__. Here you can also find information about professional services and OTOBO administrator training seminars from Rother OSS GmbH, the creator of OTOBO."
+msgid "The OTOBO website with source code, documentation and news is available at `www.otobo.io <https://www.otobo.io/>`__. Here you can also find information about professional services and OTOBO administrator training seminars from Rother OSS GmbH, the creator of OTOBO."
 msgstr ""
 
 #: ../content/contributing.rst:6
@@ -1036,8 +1036,7 @@ msgid "The translations are contributed and maintained mainly by OTOBO users, so
 msgstr ""
 
 #: ../content/contributing/translate.rst:6
-#: ../content/documentation/translate-documentation.rst:4
-msgid "All translations of the OTOBO GUI, the public extension modules and the documentations are managed using `Weblate <https://translate.otobo.de/>`__."
+msgid "All translations of the OTOBO GUI, the public extension modules and the documentations are managed using `Weblate <https://translate.otobo.org/>`__."
 msgstr ""
 
 #: ../content/contributing/translate.rst:8
@@ -1045,7 +1044,7 @@ msgid "To contribute to translations:"
 msgstr ""
 
 #: ../content/contributing/translate.rst:10
-msgid "Sign up for a free translator account on `Weblate <https://translate.otobo.de/>`__."
+msgid "Sign up for a free translator account on `Weblate <https://translate.otobo.org/>`__."
 msgstr ""
 
 #: ../content/contributing/translate.rst:11
@@ -1061,8 +1060,7 @@ msgid "If your language is not listed in the dashboard, you can request a langua
 msgstr ""
 
 #: ../content/contributing/translate.rst:18
-#: ../content/documentation/translate-documentation.rst:6
-msgid "In OTOBO 10 the documentations are available in *reStructuredText* format. Be careful not to break the structure while translating the documentation."
+msgid "The documentations are available in *reStructuredText* format. Be careful not to break the structure while translating the documentation."
 msgstr ""
 
 #: ../content/contributing/translate.rst:22
@@ -1220,7 +1218,7 @@ msgid "Unit Test API"
 msgstr ""
 
 #: ../content/contributing/unit-tests.rst:200
-msgid "OTOBO provides API for unit testing that was used in the previous example. Here we'll list the most important functions, please also see the online API reference of ```Kernel::System::UnitTest`` <https://otobo.github.io/doc/api/otobo/8.0/Perl/Kernel/System/UnitTest.pm.html>`__."
+msgid "OTOBO provides API for unit testing that was used in the previous example. Here we'll list the most important functions, please also see the online API reference of ```Kernel::System::UnitTest`` <https://github.com/RotherOSS/otobo/blob/rel-10_1/Kernel/System/UnitTest/Helper.pm>`__."
 msgstr ""
 
 #: ../content/contributing/unit-tests.rst:210
@@ -1369,7 +1367,7 @@ msgid "Documentation"
 msgstr ""
 
 #: ../content/documentation.rst:4
-msgid "In OTOBO 10 the documentations are available in *reStructuredText* format. Various outputs are available on the `OTOBO documentation page <https://doc.otobo.de/>`__, like HTML, EPUB and PDF."
+msgid "The documentations are available in *reStructuredText* format. Various outputs are available on the `OTOBO documentation page <https://doc.otobo.org/>`__, like HTML, EPUB and PDF."
 msgstr ""
 
 #: ../content/documentation.rst:6
@@ -1754,6 +1752,14 @@ msgstr ""
 
 #: ../content/documentation/translate-documentation.rst:2
 msgid "Translating the Documentation"
+msgstr ""
+
+#: ../content/documentation/translate-documentation.rst:4
+msgid "All translations of the OTOBO GUI, the public extension modules and the documentations are managed using `Weblate <https://translate.otobo.de/>`__."
+msgstr ""
+
+#: ../content/documentation/translate-documentation.rst:6
+msgid "In OTOBO 10 the documentations are available in *reStructuredText* format. Be careful not to break the structure while translating the documentation."
 msgstr ""
 
 #: ../content/documentation/translate-documentation.rst:8
@@ -2141,7 +2147,8 @@ msgstr ""
 #: ../content/get-started/architecture.rst:208
 #: ../content/get-started/architecture.rst:220
 #: ../content/get-started/architecture.rst:231
-msgid "For more information see the `Documentation Portal <https://doc.otobo.com/doc/>`__."
+#: ../content/how-it-works/templates.rst:397
+msgid "For more information see the `Documentation Portal <https://doc.otobo.org/>`__."
 msgstr ""
 
 #: ../content/get-started/architecture.rst:121
@@ -2296,10 +2303,6 @@ msgstr ""
 
 #: ../content/get-started/architecture.rst:237
 msgid "The database interface supports different databases."
-msgstr ""
-
-#: ../content/get-started/architecture.rst:239
-msgid "For the OTOBO data model please refer to the files in your ``/doc`` directory. Alternatively you can look at the data model on `GitHub <https://github.com/RotherOSS/otobo/blob/rel-10_0/development/diagrams/Database/OTOBODatabaseDiagram.png>`__."
 msgstr ""
 
 #: ../content/get-started/development-environment.rst:2
@@ -3766,10 +3769,6 @@ msgstr ""
 
 #: ../content/how-it-works/templates.rst:394
 msgid "Note how the blocks have both their name and an optional set of data passed in as separate parameters to the block function call. Data inserting commands inside a block always need the data provided to the block function call of this block, not the general template rendering call."
-msgstr ""
-
-#: ../content/how-it-works/templates.rst:397
-msgid "For more information see the `Documentation Portal <https://doc.otobo.de/>`__."
 msgstr ""
 
 #: ../content/how-it-works/templates.rst:401
@@ -7292,250 +7291,6 @@ msgstr ""
 msgid "You should stick to the code of ``GetTNByString()`` as used in existing ticket number generators to prevent problems with ticket number parsing. Also the routine to detect a loop in ``TicketCreateNumber()`` should be kept intact to prevent duplicate ticket numbers."
 msgstr ""
 
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:2
-msgid "Writing A New OTOBO Front End Component"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:4
-msgid "In this example, we will try to write a new OTOBO front end component. Starting with OTOBO 10, the framework supports single page application front ends written in Vue.js and based on a new JavaScript toolchain. First iteration contains the new external interface, for which we will try to write a custom component. You will need to have a running OTOBO :doc:`../get-started/development-environment` as specified in the chapter of the same name."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:11
-msgid "The Goal"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:13
-msgid "We want to write a small front end component that displays the text *Hello World* when called up. This will be a route component, meaning it will be available in the external interface when called with a carefully crafted URL."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:18
-msgid "Using The Skeleton Command"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:20
-msgid "To speed up the development, we should use a skeleton command to get a boilerplate template file which we can build upon."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:22
-msgid "On a running OTOBO instance, call the following command to generate the template. We will use ``HelloWorld`` as the name of our new component:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:29
-msgid "In the command ``--component-directory`` is the directory of your module, ``--component-subdirectory`` path under ``Frontend/`` folder that will house the component file. For now, use ``--no-docs`` switch to skip creation of the documentation component for the design system."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:32
-msgid "This command will generate two files with following paths:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:42
-msgid "The Route Configuration"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:44
-msgid "In order to allow the route in the external interface application, we need to add a correct route configuration that points to our component. Therefore we create a file ``Kernel/Config/Files/XML/HelloWorld.xml`` with following definition:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:90
-msgid "``Group`` and ``GroupRo`` can be used to limit the route screen to users with certain groups."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:91
-msgid "Please note that this only concerns the authenticated customer users."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:93
-msgid "``Path`` is actually the slug under which the route component will be available."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:93
-msgid "The full URL in this case will be ``/external/hello-world``, and any subsequent path component will be passed as a parameter named ``headingText``. If your system has ``Frontend::PrefixPath`` configured, full URL will be prepended by it."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:95
-msgid "``Alias`` can be used to provide an alias for the same route (e.g., ``/hello-world-alt``)."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:96
-msgid "It will point to the same component."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:98
-msgid "``Component`` is the component identifier, first part of the filename, without the ``.vue`` extension."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:98
-msgid "In case of component folders, it's the name of the root folder. See :ref:`Component Folders` for more information."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:100
-msgid "``IsPublic`` defines if the route will be accessible by unauthenticated users (0/Empty - not accessible, 1 - accessible)."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:103
-msgid "``Props`` defines if the route will be passed URI parameters as prop values (0/Empty - not passed, 1 - passed)."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:102
-msgid "See :ref:`Passing Parameters to the Route Component` for more information."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:106
-msgid "Component Template Code"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:108
-msgid "Let's fire up the code editor now and take a closer look at the ``HelloWorld.vue`` file that our skeleton command created."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:110
-msgid "Top part of the file contains a template section which should contain Vue.js template code. For example, let's modify it so it displays a heading with a text variable:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:129
-msgid "OTOBO supports number of filters, with ``translate`` being one of them. It even supports translation of string literals with placeholder values, you can use it like this:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:138
-msgid "Component Core Code"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:140
-msgid "Next, we add a support for a prop to our component core code block, following is a modified and abridged version suitable for an example:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:157
-msgid "This adds a prop with the name ``headingText`` to our component, which is of type string and has a sensible default value."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:159
-msgid "Usage of ``translatable()`` no-op method is limited to marking translatable strings which appear in the code. Please note that this is not required for string literals which are piped to the translate filter, as this will be assumed from the start. Rule of thumb is to use the marker anywhere where the string is not translated at the place where it is defined."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:165
-msgid "Component Style Code"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:167
-msgid "Last, but not the least, we have an option to specify styles used by the component. For this we have access to the SCSS, which is a flavor of SASS CSS extension set. To leverage it, just add a style tag at the end of the component file:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:182
-msgid "Inside the style block, you will have access to certain set of global variables and mixins. Please refer to the framework code for details (take a look at the ``Frontend/Styles/globals.js``)."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:185
-msgid "Please note that while the styles will be loaded only when your component is referenced, these will be globally available afterwards since the CSS is inherently global for the same page. There is an option to scope the styles just to your component, you can do this via the ``scoped`` attribute on the style tag, but this might not be necessary with clever usage of BEM approach in designing your class names."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:190
-msgid "Passing Parameters to the Route Component"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:192
-msgid "In the route configuration above, we defined the route path that contains a parameter placeholder (``headingText``). By activating the ``Props`` flag, we made sure that the value of this parameter will be bound to our component prop with the same name every time a route is entered."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:195
-msgid "For example, if we enter the route via the ``/external/hello-world`` URL, our component prop will be undefined and therefore will get its default value."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:200
-msgid "Passing Parameters - Default Prop Value"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:202
-msgid "But, if we access the route via the ``/external/hello-world/Value``, the prop will be set to string ``Value``, and even automatically translated in the current user language (where applicable)."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:207
-msgid "Passing Parameters - Translated Prop Value"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:211
-msgid "Component Folders"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:213
-msgid "In case of self-enclosed components, you might want to ship some additional files with it. Sometimes it's better to modularize the code base since it's easier to maintain. In case of front end components you have a really simple way of doing this: component folders. Instead of a single ``.vue`` file for a component, enclose the file named ``index.vue`` in a folder named as your component. Something like this:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:224
-msgid "Then, simply add new files in the same folder, following a sane structure:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:238
-msgid "You get the idea. It will then be possible to reference the new files via relative paths, in order to achieve something like this in the parent component (``index.vue``):"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:247
-msgid "Or, something like this:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:261
-msgid "Even external styles can be referenced in the correct block:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:269
-msgid "With this approach you will be left with a packaged component in a single folder that follows the logical tree hierarchy, and makes all resources easily findable when needed."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:273
-msgid "Packaging Additional Vendor Modules"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:275
-msgid "In certain cases, you might need to ship additional Node.js modules with your package. Unfortunately, both NPM and OTOBO do not support easy addition of modules to the root ``node_modules/`` folder, but there is a mechanism to provide pre-packaged module files."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:278
-msgid "Simply create a ``Frontend/Vendor`` folder in your package, and add your module resources in sub-folders within it."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:280
-msgid "For example, let us assume we want to ship a useful ``vue-full-calendar`` component and its dependencies as part of our package. This component has following NPM dependencies:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:288
-msgid "However, some of its dependencies have even more dependencies and we can inspect them too:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:300
-msgid "Quick check will inform us that both ``babel-runtime`` and ``moment`` are actually part of the OTOBO framework dependencies:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:321
-msgid "This means that we do not have to ship those modules too, since they will be available out-of-box. While it's cumbersome to check all dependencies, it will be worthwhile because our package will be smaller. We will also prevent issues with overriding framework dependencies, since ``Frontend/Vendor`` wins always."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:325
-msgid "Let's now install what we need and discard what we don't need. The easiest way to do it is via the following NPM command:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:345
-msgid "Now we remove those modules which we know are provided by the framework:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:358
-msgid "Much better. Now we move the modules to their correct place:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:367
-msgid "Final optimization would be to remove unneeded files from the specific module folders. This might prove to be complicated, but it's worth it since it will further reduce size of the modules and number of files that need to be included in the package."
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:370
-msgid "For example, let's remove minimized JS files from the ``fullcalendar`` module because we identified that the Vue component uses full dist files only:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:376
-msgid "It's also safe to remove jQuery source and minimized files as well, since the ``fullcalendar`` uses original dist files too:"
-msgstr ""
-
-#: ../content/how-to-extend-otobo/writing-new-otobo-frontend-component.rst:384
-msgid "We are left with approximatly 100+ files which we need to include in our SOPM files, like any other regular package file. Once we do this, these dependencies will be present and resolvable in the target system:"
-msgstr ""
-
 #: ../content/how-to-extend-otobo/writing-otobo-application.rst:2
 msgid "Writing A New OTOBO Front End Module"
 msgstr ""
@@ -8039,652 +7794,6 @@ msgstr ""
 
 #: ../content/how-to-publish-otobo-extensions/package-management.rst:67
 msgid "CMD: ``bin/otobo.Console.pl Admin::Package::List``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:2
-msgid "Package Porting"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:4
-msgid "With every new minor or major version of OTOBO, you need to port your packages and make sure they still work with the OTOBO API."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:6
-msgid "This section lists changes that you need to examine when porting your package from OTOBO 7 to 8."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:10
-msgid "Front End Messages"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:12
-msgid "In an effort to improve consistency and enforce new UX guidelines, a new and common front end messages API has been introduced in OTOBO 8. Developers should strive to use only this way of informing users of application changes. A front end component has been created for this feature, and it's included by default in every application."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:16
-msgid "The API has been reused from a previous integration, albeit with some changes. By emitting an event on the global event bus it is still possible to trigger display of a message on the user screen. For example, in order to show a toast style message, you can just emit an event like so:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:31
-msgid "If your use case is to prevent user from interacting with the app until they make a choice or acknowledge a message, you can trigger display of a blocking modal message. The interface is similar, please note the different name of the event:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:45
-msgid "Both message styles provide numerous configuration options, so make sure to consult the `component documentation <https://doc.otobo.de/doc/api/otobo/8.0/frontend/dist/designsystem/#/documentation/components/common/common-messages>`__  in the design system for complete API description."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:49
-msgid "Renamed Message Events"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:51
-msgid "Front end message component improvements meant that some event names had to be renamed, it will be expected from you to port existing packages that use them to conform to the new format. Please find a table below containing all affected events."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:55
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:111
-msgid "Old name"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:55
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:111
-msgid "New name"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:57
-msgid "``showNotification``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:57
-msgid "``showToastMessage``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:59
-msgid "``clearNotification``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:59
-msgid "``hideToastMessage``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:64
-msgid "Styling Improvements"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:66
-msgid "In OTOBO 7, new front end stack has been introduced. However, since only one major front end application was shipped (for the external interface), there was no need to make sure that components living in the shared namespace have support for different styling. With OTOBO 8, this was bound to change, and now OTOBO supports app-specific styling in components."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:72
-msgid "Application Specific Styling in Shared Components"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:74
-msgid "Usage is quite simple: whenever you need to apply an app-specific style, wrap your SCSS code in the following mixin:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:90
-msgid "Usage of the mixin guarantees your block will only be loaded where appropriate (in this example in the external interface app). In the block you are free to use application specific global variables and functions, without any restrictions. Everything that is available within the app will be allowed."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:95
-msgid "Design system will load appropriate style depending on current choice. For example, there will be a drop-down menu shown above the component example, allowing the user to switch the styles. All you have to do is make sure your component lives in the shared namespace and implements the mixin above, as needed."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:99
-msgid "In order to provide this mechanism, it was required to refactor all the styles to conform to the BEM specification. This now applies to any variable names, mixins, functions, etc. By looking at their names, now it will be perfectly clear where they are coming from, and the chance for any possible collisions is decreased to the minimum."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:105
-msgid "Renamed SCSS Literals"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:107
-msgid "Since some SCSS literals had to be renamed, it will be expected from you to port existing packages that use them to conform to the new format. Please find a table below containing all affected literals."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:111
-msgid "Namespace"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:111
-msgid "Origin"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:113
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:115
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:117
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:119
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:121
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:123
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:125
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:127
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:129
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:131
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:133
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:135
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:137
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:139
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:141
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:143
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:145
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:147
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:149
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:151
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:153
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:155
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:157
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:159
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:161
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:163
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:165
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:167
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:169
-msgid "Shared"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:113
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:115
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:117
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:119
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:121
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:123
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:125
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:127
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:129
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:131
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:133
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:135
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:137
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:139
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:141
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:143
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:183
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:185
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:187
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:189
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:191
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:193
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:195
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:197
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:199
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:201
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:203
-msgid "*_colors*"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:113
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:115
-msgid "``$base``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:113
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:115
-msgid "``$Color__Base``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:117
-msgid "``$white``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:117
-msgid "``$Color__White``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:119
-msgid "``$alert``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:119
-msgid "``$Color__Alert``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:121
-msgid "``$warning``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:121
-msgid "``$Color__Warning``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:123
-msgid "``$success``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:123
-msgid "``$Color__Success``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:125
-msgid "``$shadow``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:125
-msgid "``$Color__Shadow``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:127
-msgid "``$black100``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:127
-msgid "``$Color__Black100``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:129
-msgid "``$black90``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:129
-msgid "``$Color__Black90``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:131
-msgid "``$black80``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:131
-msgid "``$Color__Black80``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:133
-msgid "``$black70``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:133
-msgid "``$Color__Black70``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:135
-msgid "``$black50``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:135
-msgid "``$Color__Black50``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:137
-msgid "``$black30``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:137
-msgid "``$Color__Black30``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:139
-msgid "``$black20``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:139
-msgid "``$Color__Black20``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:141
-msgid "``$black10``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:141
-msgid "``$Color__Black10``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:143
-msgid "``$black4``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:143
-msgid "``$Color__Black4``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:145
-msgid "*_functions*"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:145
-msgid "``calculateRem``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:145
-msgid "``Function__CalculateRem``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:147
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:149
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:151
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:153
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:155
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:157
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:159
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:161
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:163
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:165
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:167
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:169
-msgid "*_mixins*"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:147
-msgid "``border-radius``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:147
-msgid "``Mixin__BorderRadius``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:149
-msgid "``list-reset``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:149
-msgid "``Mixin__ListReset``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:151
-msgid "``FontSize``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:151
-msgid "``Mixin__FontSize``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:153
-msgid "``MarginBottom--Responsive``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:153
-msgid "``Mixin__MarginBottom--Responsive``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:155
-msgid "``shadow``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:155
-msgid "``Mixin__Shadow``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:157
-msgid "``placeholder``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:157
-msgid "``Mixin__Placeholder``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:159
-msgid "``float-label-container``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:159
-msgid "``Mixin__FloatLabel__Container``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:161
-msgid "``float-label``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:161
-msgid "``Mixin__FloatLabel``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:163
-msgid "``float-label-input``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:163
-msgid "``Mixin__FloatLabel__Input``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:165
-msgid "``float-label-scaled``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:165
-msgid "``Mixin__FloatLabel--Scaled``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:167
-msgid "``linearGradient``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:167
-msgid "``Mixin__LinearGradient``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:169
-msgid "``linearGradientoverlay``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:169
-msgid "``Mixin__LinearGradient--Overlay``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:171
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:173
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:175
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:177
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:179
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:181
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:183
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:185
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:187
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:189
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:191
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:193
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:195
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:197
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:199
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:201
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:203
-msgid "External"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:171
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:173
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:175
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:177
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:179
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:181
-msgid "*_variables*"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:171
-msgid "``$container-max-width``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:171
-msgid "``$Variable__External__ContainerMaxWidth``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:173
-msgid "``$spacing-small``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:173
-msgid "``$Variable__External__Spacing--Small``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:175
-msgid "``$spacing-medium``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:175
-msgid "``$Variable__External__Spacing--Medium``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:177
-msgid "``$font-small``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:177
-msgid "``$Variable__External__FontSize--Small``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:179
-msgid "``$font-smaller``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:179
-msgid "``$Variable__External__FontSize--Smaller``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:181
-msgid "``$font-smallest``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:181
-msgid "``$Variable__External__FontSize--Smallest``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:183
-msgid "``$primary``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:183
-msgid "``$Color__External__Primary``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:185
-msgid "``$primary-darker``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:185
-msgid "``$Color__External__Primary--Darker``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:187
-msgid "``$primary-dark``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:187
-msgid "``$Color__External__Primary--Dark``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:189
-msgid "``$primary-lighter``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:189
-msgid "``$Color__External__Primary--Lighter``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:191
-msgid "``$primary-light``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:191
-msgid "``$Color__External__Primary--Light``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:193
-msgid "``$highlight``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:193
-msgid "``$Color__External__Highlight``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:195
-msgid "``$highlight-darker``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:195
-msgid "``$Color__External__Highlight--Darker``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:197
-msgid "``$highlight-dark``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:197
-msgid "``$Color__External__Highlight--Dark``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:199
-msgid "``$highlight-lighter``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:199
-msgid "``$Color__External__Highlight--Lighter``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:201
-msgid "``$highlight-light``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:201
-msgid "``$Color__External__Highlight--Light``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:203
-msgid "``$gray-light``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:203
-msgid "``$Color__External__Gray--Light``"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:208
-msgid "Encode API Changed"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:210
-msgid "The legacy method ``Convert2CharsetInternal()`` was dropped. Please replace any usages of this with ``Convert()`` and a ``To => 'utf-8'`` parameter like this:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:221
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:252
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:281
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:322
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:388
-msgid "Replace this by:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:234
-msgid "LinkObject API Changed"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:236
-msgid "The method ``LinkAdd()`` has a slightly changed return value. Instead of a boolean return value it returns now the ``LinkID`` of the added link. You need to save the ``LinkID`` in order to delete a link later."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:266
-msgid "The method ``LinkDelete()`` has a changed signature and return value. Instead of a boolean return value it returns now the ``LinkData`` as a hash. The parameter list now only requires the ``LinkID`` and the ``UserID``."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:292
-msgid "Event Handling Changes"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:294
-msgid "The event handling was changed from the previous ``Kernel::System::Event`` and ``Kernel::System::EventHandler`` modules to the `Moose <https://metacpan.org/pod/Moose>`__ role based ``Kernel::System::Event::Handler`` which handles all event types and modules in dedicated event queues."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:296
-msgid "Back end files emitting events (i.e. containing ``EventHandler()`` calls) have to be modified to use the new event handling role."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:298
-msgid "Remove code like this:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:344
-msgid "In order to ensure the correct behavior it is imperative that all possible events for an object type are known via the system configuration (e.g., ``Events###Ticket`` for all ticket events). **This configuration is now required**. Exceptions for dynamically created events like those of dynamic fields have to be added to ``Kernel::System::Event::Handler::_EventListBuild``."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:348
-msgid "A configuration like this:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:363
-msgid "Should be modified and amended as necessary, like this:"
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:379
-msgid "As the generic interface provides event filters for every object type, it is now **mandatory** to provide a module for every object type which retrieves object data for the filter. These modules reside in ``Kernel/GenericInterface/Event/ObjectType``."
-msgstr ""
-
-#: ../content/how-to-publish-otobo-extensions/package-porting.rst:382
-msgid "If an event list is required in your code and you have an occurrence of this:"
 msgstr ""
 
 #: ../content/index.rst:7
