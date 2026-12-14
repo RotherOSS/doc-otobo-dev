@@ -6,5 +6,4 @@ How to Extend OTOBO
    :caption: Contents
 
    how-to-extend-otobo/writing-otobo-application
-   how-to-extend-otobo/writing-new-otobo-frontend-component
    how-to-extend-otobo/otobo-module-layers
