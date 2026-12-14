@@ -7,4 +7,3 @@ How to Publish Your OTOBO Extensions
 
    how-to-publish-otobo-extensions/package-management
    how-to-publish-otobo-extensions/package-building
-   how-to-publish-otobo-extensions/package-porting

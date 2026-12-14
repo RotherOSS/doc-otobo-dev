@@ -197,7 +197,7 @@ Provide ``--verbose`` argument in order to see messages about successful tests t
 Unit Test API
 -------------
 
-OTOBO provides API for unit testing that was used in the previous example. Here we'll list the most important functions, please also see the online API reference of ```Kernel::System::UnitTest`` <https://otobo.github.io/doc/api/otobo/8.0/Perl/Kernel/System/UnitTest.pm.html>`__.
+OTOBO provides API for unit testing that was used in the previous example. Here we'll list the most important functions, please also see the online API reference of ```Kernel::System::UnitTest`` <https://github.com/RotherOSS/otobo/blob/rel-10_1/Kernel/System/UnitTest/Helper.pm>`__.
 
 ``True()``
    This function tests whether given scalar value is a true value in Perl.

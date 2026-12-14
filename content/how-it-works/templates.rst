@@ -394,7 +394,7 @@ Let's look at how the blocks are called from the application module:
 Note how the blocks have both their name and an optional set of data passed in as separate parameters to the block function call.
 Data inserting commands inside a block always need the data provided to the block function call of this block, not the general template rendering call.
 
-For more information see the `Documentation Portal <https://doc.otobo.de/>`__.
+For more information see the `Documentation Portal <https://doc.otobo.org/>`__.
 
 
 ``[% WRAPPER JSOnDocumentComplete %]...[% END %]``
