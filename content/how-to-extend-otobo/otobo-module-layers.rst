@@ -37,7 +37,6 @@ OTOBO has a large number of so-called *module layers* which make it very easy to
    otobo-module-layers/dashboard
    otobo-module-layers/notify
    otobo-module-layers/ticket-menu
-   otobo-module-layers/rootapplication
 
 .. toctree::
    :maxdepth: 3
