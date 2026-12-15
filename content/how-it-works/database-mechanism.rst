@@ -42,7 +42,7 @@ INSERT/UPDATE/DELETE statements
     );
 
 A special feature is the possibility to insert a timestamp that is generated on the client side.
-Using the client time avoids inconsistences with a divergent time on the database host.
+Using the client time avoids inconsistencies with a divergent time on the database host.
 
 .. code-block:: Perl
 
@@ -105,7 +105,7 @@ SELECT statement
 
 .. note::
 
-   Use the ``Bind`` attribute whereever you can, especially for long statements. If you use ``Bind`` you do not need the function ``Quote()``.
+   Use the ``Bind`` attribute wherever you can, especially for long statements. If you use ``Bind`` you do not need the function ``Quote()``.
 
 .. note::
 
