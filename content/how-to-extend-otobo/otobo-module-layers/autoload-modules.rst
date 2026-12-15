@@ -6,7 +6,7 @@ They are required whenever a new config is loaded. This assures that they are av
 The primary use of autoload modules is to add, or to override, core functionality. Please handle with care!
 
 Autoload Module Configuration Example
--------------------------------------------------
+-------------------------------------
 
 In order to activate an autoload module it must be declared in the system configuration. See for example
 the activation of our sample module ``Kernel::Autoload::Test`` in ``Kernel/Config/Files/XML/Framework.xml``.
@@ -48,7 +48,7 @@ See ``scripts/test/Config/Autoload.t`` for an example of how the new subroutine 
 Because of the line ``use Kernel::System::Valid`` we could also override existing methods. But that is not recommended.
 
 Modifying Existing Methods of Core Modules
-----------------------------~~~~~~~~~~~~--
+------------------------------------------
 
 Often it suffices to modify existing code. This can by overriding the relevant subroutine.
 

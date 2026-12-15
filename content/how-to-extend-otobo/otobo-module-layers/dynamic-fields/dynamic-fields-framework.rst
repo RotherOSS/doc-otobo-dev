@@ -21,7 +21,7 @@ The dynamic field back end is the master controller of all the drivers. Each fun
 
 This module is also responsible to call specific functions on each object type delegate (like ``Ticket`` or ``Article``) e.g. to add a history entry or fire an event.
 
-The ``BackendObject`` also provides the method ``HasBehavior``. This allows dynamic field drivers to communicate their capabilities to  interested parties.
+The ``BackendObject`` also provides the method ``HasBehavior``. This allows dynamic field drivers to communicate their capabilities to interested parties.
 
 This module is located in ``$OTOBO_HOME/Kernel/System/DynamicField/Backend.pm``.
 

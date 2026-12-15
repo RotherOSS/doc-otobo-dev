@@ -2,7 +2,7 @@ Ticket Event Module
 ===================
 
 Ticket event modules are running right after a ticket or an article action took place.
-Per convention these modules are located in the directory ``Kernel/System/Ticket/Event``. A ticket event module needs only two functions: ``new()`` and ``Run()``. The method ``Run()`` receives at least the parameters ``Event``, ``UserID`` and ``Data``. The parameter ``Data`` is a referecne to a hash.
+Per convention these modules are located in the directory ``Kernel/System/Ticket/Event``. A ticket event module needs only two functions: ``new()`` and ``Run()``. The method ``Run()`` receives at least the parameters ``Event``, ``UserID`` and ``Data``. The parameter ``Data`` is a reference to a hash.
 It contains data of the ticket and, in the case of article related events, also data of the article.
 
 

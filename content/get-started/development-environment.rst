@@ -70,13 +70,13 @@ To remove links from OTOBO enter the following command:
    shell> ~/src/module-tools/remove_links.pl ~/src/otobo/
 
 
-Tipps and tricks
-----------------
+Tips and Tricks
+---------------
 
-Debug syntax errors in OTOBO perl files
+Debug Syntax Errors in OTOBO Perl Files
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Change to the OTOBO Homedirectory:
+Change to the OTOBO home directory:
 
 .. code-block:: bash
 
